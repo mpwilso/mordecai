@@ -41,7 +41,7 @@ mordecai = "mordecai.cli:main"
 [dependency-groups]
 dev = [
     "coverage==7.17.0",
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "ruff==0.17.2",
 ]
 # The reference validator, used by a test to cross-check every stored and exported skill:
